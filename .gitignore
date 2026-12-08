@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local ProcessSentry databases & reports
+*.db
+*.db-wal
+*.db-shm
+report.json
+leak_report.json
+
+# Environments
+.venv/
+venv/
+.env
